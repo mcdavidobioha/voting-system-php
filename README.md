@@ -1,3 +1,5 @@
+# VoteNG — PHP Voting System
+
 <p align="center">
   <img src="docs/banner.png" alt="VoteNG — online voting with voter, contestant and admin portals" width="100%">
 </p>
